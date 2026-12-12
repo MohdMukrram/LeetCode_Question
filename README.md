@@ -1241,4 +1241,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0037-sudoku-solver) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->

@@ -9,6 +9,7 @@
 | [0032-longest-valid-parentheses](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0063-unique-paths-ii) |
 | [0097-interleaving-string](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0115-distinct-subsequences) |
@@ -95,6 +96,7 @@
 | [0002-add-two-numbers](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0013-roman-to-integer) |
+| [0062-unique-paths](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0202-happy-number) |
@@ -922,6 +924,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0062-unique-paths) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/MohdMukrram/LeetCode_Question/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MohdMukrram/LeetCode_Question/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/MohdMukrram/LeetCode_Question/tree/master/3518-smallest-palindromic-rearrangement-ii) |

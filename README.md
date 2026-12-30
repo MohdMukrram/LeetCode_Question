@@ -27,6 +27,7 @@
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0312-burst-balloons) |
 | [0410-split-array-largest-sum](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0410-split-array-largest-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0416-partition-equal-subset-sum) |
 | [0472-concatenated-words](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0472-concatenated-words) |
 | [0486-predict-the-winner](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0486-predict-the-winner) |
 | [0542-01-matrix](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0542-01-matrix) |
@@ -203,6 +204,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0414-third-maximum-number) |
+| [0416-partition-equal-subset-sum](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0463-island-perimeter](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0463-island-perimeter) |
 | [0472-concatenated-words](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0472-concatenated-words) |
@@ -1265,4 +1267,12 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0005-longest-palindromic-substring) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/MohdMukrram/LeetCode_Question/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
